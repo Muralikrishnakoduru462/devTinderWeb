@@ -4,14 +4,11 @@ const connectionSlice = createSlice({
   name: "connection",
   initialState: null,
   reducers: {
-    addConnections: (state, action) => {
-      return action.payload;
-    },
-    removeConnections: (state, action) => {
-      return null;
-    },
+    addConnections: (state, action) => action.payload,
+    removeConnections: () => null,
   },
 });
 
 export const { addConnections, removeConnections } = connectionSlice.actions;
+
 export default connectionSlice.reducer;
